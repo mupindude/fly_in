@@ -1,0 +1,17 @@
+[project]
+name = "fly-in"
+version = "0.1.0"
+description = "Drone routing simulation (42 curriculum)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "flake8==7.3.0",
+    "mypy==2.3.1",
+    "pytest",
+]
+
+[tool.uv]
+package = false
